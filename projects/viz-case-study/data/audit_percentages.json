@@ -1,0 +1,71 @@
+{
+  "shape": {
+    "rows": 5,
+    "cols": 3
+  },
+  "columns": [
+    {
+      "name": "metric",
+      "dtype": "str",
+      "n_missing": 0,
+      "missing_pct": 0.0,
+      "n_unique": 5,
+      "top_values": [
+        {
+          "value": "hap.I indica share",
+          "count": 1
+        },
+        {
+          "value": "hap.II japonica share",
+          "count": 1
+        },
+        {
+          "value": "hap.I+II of population",
+          "count": 1
+        },
+        {
+          "value": "OsMADS16 hap.I/III indica",
+          "count": 1
+        },
+        {
+          "value": "OsMADS16 hap.II/IV japonica",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "percentage",
+      "dtype": "float64",
+      "n_missing": 0,
+      "missing_pct": 0.0,
+      "n_unique": 5,
+      "min": 92.8,
+      "median": 93.8,
+      "max": 98.1,
+      "mean": 94.97999999999999,
+      "std": 2.4045789652244722,
+      "n_outliers_iqr": 0
+    },
+    {
+      "name": "group",
+      "dtype": "str",
+      "n_missing": 0,
+      "missing_pct": 0.0,
+      "n_unique": 2,
+      "top_values": [
+        {
+          "value": "OsMADS2",
+          "count": 3
+        },
+        {
+          "value": "OsMADS16",
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "duplicated_rows": 0,
+  "total_cells": 15,
+  "missing_cells": 0,
+  "missing_rate_overall": 0.0
+}
